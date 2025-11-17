@@ -15,7 +15,7 @@
     "watch": "webpack -w"
   },
   "dependencies": {
-    "@types/events": "^3.0.0",
+    "@types/events": "^3.0.3",
     "dom-loaded": "^2.0.0",
     "github-injection": "^1.1.0",
     "select-dom": "^5.1.0",
