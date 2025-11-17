@@ -19,7 +19,7 @@
     "dom-loaded": "^2.0.0",
     "github-injection": "^1.1.0",
     "select-dom": "^5.1.0",
-    "webextension-polyfill": "^0.10.0"
+    "webextension-polyfill": "^0.12.0"
   },
   "devDependencies": {
     "copy-webpack-plugin": "^11.0.0",
