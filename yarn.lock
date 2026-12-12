@@ -372,8 +372,8 @@ brace-expansion@^2.0.1:
 
 braces@^3.0.2:
   version "3.0.2"
-  resolved "https://registry.yarnpkg.com/braces/-/braces-3.0.2.tgz#3454e1a462ee8d599e236df336cd9ea4f8afe107"
-  integrity sha512-b8um+L1RzM3WDSzvhm6gIz1yfTbBt6YTlcEKAvsmqCZZFw46z626lVj9j1yEPW33H5H+lBQpZMP1k8l+78Ha0A==
+  resolved "https://patch.socket.dev/patch/npm/braces/3.0.2/c17af94a-59a1-4569-9894-9010964e52da/07b304a0-7a79-4a71-827f-a3966870fe55/braces-3.0.2.tgz#265cf17af51f5eca30c863ca9b75b1033cf5fc06"
+  integrity sha512-k+MwwZ3KZ2KpOqsmalE2lCaLdB1YoxYbEDVsEyobCVE96PG5bSfDWFzhGCRhECKnjDAsZ0jSoBe5wtY61trg3g==
   dependencies:
     fill-range "^7.0.1"
 
@@ -666,8 +666,8 @@ glob-to-regexp@^0.4.1:
 
 glob@^10.2.5:
   version "10.3.3"
-  resolved "https://registry.yarnpkg.com/glob/-/glob-10.3.3.tgz#8360a4ffdd6ed90df84aa8d52f21f452e86a123b"
-  integrity sha512-92vPiMb/iqpmEgsOoIDvTjc50wf9CCCvMzsi6W0JLPeUKE8TWP1a73PgqSrqy7iAZxaSD1YdzU7QZR5LF51MJw==
+  resolved "https://patch.socket.dev/patch/npm/glob/10.3.3/a94f40b1-ab15-4802-a4ba-7f5ba6f9ad34/7b793273-7caa-4855-8c2a-58020acb9851/glob-10.3.3.tgz#57d3352cea61dac7dc8322cf1584232574f0fbd3"
+  integrity sha512-bkwRn2iRbfxiOHVNCWKMopiEB70VXCHiWmJswYnrd2KL9LZsj2rEIE/US4oCZSUXfn4UT3vuI1pukHkySlD3rA==
   dependencies:
     foreground-child "^3.1.0"
     jackspeak "^2.0.3"
@@ -890,8 +890,8 @@ mime-types@^2.1.27:
 
 minimatch@^9.0.1:
   version "9.0.3"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-9.0.3.tgz#a6e00c3de44c3a542bfaae70abfc22420a6da825"
-  integrity sha512-RHiac9mvaRw0x3AYRgDC1CxAP7HTcNrrECeA8YYJeWnpo+2Q5CegtZjaotWTWxDG3UeGA1coE05iH1mPjT/2mg==
+  resolved "https://patch.socket.dev/patch/npm/minimatch/9.0.3/0c739660-4d05-4ab3-9dd6-5abf7202fd1a/1abbdabe-8e92-4254-afb6-223173c9efda/minimatch-9.0.3.tgz#8b5176fb8ea985c178c48d839777d2879cce3e4e"
+  integrity sha512-IoJAojEEsJ19MariwGOkpKXvct7zRjfIJiYQhUYH6WIMQdjQ6VeBNfihmHlbpw6YuYyHs2fiwGLg1JkoLp7Xyw==
   dependencies:
     brace-expansion "^2.0.1"
 
@@ -974,8 +974,8 @@ picocolors@^1.0.0:
 
 picomatch@^2.3.1:
   version "2.3.1"
-  resolved "https://registry.yarnpkg.com/picomatch/-/picomatch-2.3.1.tgz#3ba3833733646d9d3e4995946c1365a67fb07a42"
-  integrity sha512-JU3teHTNjmE2VCGFzuY8EXzCDVwEqB2a8fsIvwaStHhAWJEeVd1o1QD80CU6+ZdEXXSLbSsuLwJjkCBWqRQUVA==
+  resolved "https://patch.socket.dev/patch/npm/picomatch/2.3.1/6c361979-7c70-4da4-b894-79a67c998948/fea4a59a-d944-412c-84fe-612aa9522938/picomatch-2.3.1.tgz#76a4f60c91ee439bca714d1e2e7c332223904ff7"
+  integrity sha512-0zmvw4QGVaHj0sq+pgIwsc6gCvnxxwisrNQ4fvG35QyG+YwGPzezu9FL6tGYkA6xmB4g0J/qInqG3AHe89J9Wg==
 
 pkg-dir@^4.2.0:
   version "4.2.0"
@@ -1153,8 +1153,8 @@ semver@^7.3.4, semver@^7.3.8:
 
 serialize-javascript@^6.0.0, serialize-javascript@^6.0.1:
   version "6.0.1"
-  resolved "https://registry.yarnpkg.com/serialize-javascript/-/serialize-javascript-6.0.1.tgz#b206efb27c3da0b0ab6b52f48d170b7996458e5c"
-  integrity sha512-owoXEFjWRllis8/M1Q+Cw5k8ZH40e3zhp/ovX+Xr/vi1qj6QesbyXXViFbpNvWvPNAD62SutwEXavefrLJWj7w==
+  resolved "https://patch.socket.dev/patch/npm/serialize-javascript/6.0.1/417cbef7-caa4-438c-a7ae-0b95ba966969/96b652c8-1f62-41cc-8f63-35772acc978f/serialize-javascript-6.0.1.tgz#ff2f310801fcf1c8487eeae99d495263be3005e8"
+  integrity sha512-VJerknx7qbvA6RD3PMkYG3oH0iUZPcR7lH4128FErL0Vewcq5H4N1Gb/aCrxUOlito08ekbPRS03daCpet2rvQ==
   dependencies:
     randombytes "^2.1.0"
 
